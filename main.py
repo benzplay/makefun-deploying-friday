@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""One Line, Real Pain: Deploying on a Friday entry: one line, no padding."""
+"""One Line, Real Pain: Deploying on a Friday entry: one line, no padding.
+
+Revision pass: the line is validated before it is written, so the
+shipped entry stays one clean line inside the 140-character gate.
+"""
 
 import os
 
@@ -32,7 +36,7 @@ def run():
     with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as sink:
         sink.write(text + "\n")
     print(text)
-    print("length:", len(text), "characters")
+    print("length:", len(text), "characters, weekend pending")
 
 
 if __name__ == "__main__":
